@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#131517">
+  <title>RC Jet — Ryan Anderson</title>
+  <meta name="description" content="Ryan Anderson modeled an RC jet in Onshape, 3D-printed its components, and tested its controls and propulsion on the ground.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="viewer.css">
+  <link rel="stylesheet" href="project.css">
+  <script defer src="gallery.js"></script>
+  <script defer src="jet-paint.js"></script>
+  <script defer src="viewer.js"></script>
+  <script defer src="portfolio.js"></script>
+  <script defer src="navigation.js"></script>
+</head>
+<body class="project">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="outside" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="mark" viewBox="0 0 72 36">
+      <path fill="currentColor" d="M10 3h23c10 0 11 9 6 15-2 3-5 4-9 5l5 10H24l-6-16h10c5 0 6-6 2-6H7zM6 15h10l-6 18H0z"/>
+      <path fill="currentColor" d="M35 33 57 3h9l6 30H61l-3-18-13 18z"/>
+      <path fill="var(--accent)" d="m49 33 8-11 2 11z"/>
+    </symbol>
+  </svg>
+  <header>
+    <div class="wrap mast">
+      <a class="brand" href="index.html" aria-label="Ryan Anderson home">
+        <svg aria-hidden="true"><use href="#mark"/></svg>
+        <span>Ryan Anderson</span>
+      </a>
+
+      <a class="backlink" href="index.html#projects"><svg class="icon back" aria-hidden="true"><use href="#arrow"/></svg>All projects</a>
+    </div>
+  </header>
+  <main id="main">
+    <section id="model" class="hero" aria-labelledby="name" data-overview="Jet">
+      <div class="wrap stage">
+        <div class="intro">
+          <p class="eyebrow"><span></span>Individual project / Onshape</p>
+          <h1 id="name">RC Jet<span>.</span></h1>
+          <p class="overview">For my high school capstone, I designed and built a radio-controlled jet with automatic stabilization. I modeled the airframe with Onshape’s surfacing tools, 3D-printed the parts and tested the control surfaces and propulsion system on the ground.</p>
+          <p class="note">The final render recreates the paint scheme of my finished jet. Switch to CAD to see the landing gear, or compare all three drafts from the same angle.</p>
+          <div class="actions">
+            <a class="cta" href="#drafts">Compare drafts <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="social" href="#build">Photos &amp; videos ↓</a>
+          </div>
+        </div>
+        <figure class="viewer" aria-label="RC jet model views">
+          <div class="draft-choice" role="group" aria-label="RC jet draft">
+            <button data-draft="1" disabled aria-pressed="false">Draft 1</button>
+            <button data-draft="2" disabled aria-pressed="false">Draft 2</button>
+            <button data-draft="3" disabled aria-pressed="true">Final Draft</button>
+          </div>
+          <div class="drawing" data-angle="hero">
+            <span class="cross tr" aria-hidden="true"></span><span class="cross bl" aria-hidden="true"></span>
+            <img id="jet-render" src="assets/jet-painted-hero.webp" width="1800" height="702" alt="Silver RC jet with navy twin fins, checkerboard rudders and white wing trim" fetchpriority="high">
+          </div>
+          <figcaption></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="drafts" class="wrap block" data-jump="Drafts">
+      <div class="section-title"><h2>Three airframe designs</h2><div></div><span class="index">Onshape / Top views</span></div>
+      <p class="study-lead">I increased the wingspan from 584 to 805 mm and the overall length from 762 to 1,050 mm. These top views share the same scale. Select a draft to rotate it in the viewer.</p>
+      <div class="draft-grid">
+        <article>
+          <button data-inspect="1" aria-label="Inspect Draft 1 in the viewer"><img src="assets/jet-draft1-plan.webp" alt="Initial swept wing and twin fins seen from above" loading="lazy"></button>
+          <p class="index">Draft 1 · 584 mm span</p>
+          <h3>First attempt at surfacing</h3>
+          <p>I was still learning how to join curved surfaces in Onshape. I started with a simple round canopy that sat on top of the fuselage.</p>
+        </article>
+        <article>
+          <button data-inspect="2" aria-label="Inspect Draft 2 in the viewer"><img src="assets/jet-draft2-plan.webp" alt="Longer fuselage and wider wings with separate ailerons" loading="lazy"></button>
+          <p class="index">Draft 2 · 805 mm span</p>
+          <h3>Blending the canopy</h3>
+          <p>I modeled a transition from the back of the canopy into the fuselage. I also raised the wing’s leading edge relative to its trailing edge and modeled the ailerons separately.</p>
+        </article>
+        <article>
+          <button data-inspect="3" aria-label="Inspect the Final Draft in the viewer"><img src="assets/jet-painted-plan.webp" alt="Final wing layout with section seams, white edge trim and navy twin fins" loading="lazy"></button>
+          <p class="index">Final Draft · 805 mm span</p>
+          <h3>Preparing for printing</h3>
+          <p>I kept the larger wingspan and divided the wings into smaller sections for 3D printing. I also modeled the landing gear under the nose and wings.</p>
+        </article>
+      </div>
+      <div class="incidence">
+        <div>
+          <h3>Wing incidence</h3>
+          <p>The blue chord line connects the leading and trailing edges. It was level in Draft 1. In Draft 2 and the final design, it tilted about 4° nose-up relative to the model’s horizontal plane.</p>
+        </div>
+        <figure>
+          <figcaption>Draft 1 <strong>0°</strong></figcaption>
+          <img src="assets/wing-section-1.svg" alt="The chord runs horizontally from the rounded leading edge on the left to the trailing edge on the right.">
+        </figure>
+        <figure>
+          <figcaption>Draft 2 <strong>≈ 4°</strong></figcaption>
+          <img src="assets/wing-section-2.svg" alt="The leading edge sits above the trailing edge. The dashed line marks horizontal.">
+        </figure>
+        <p class="section-note">Cross-sections taken 15% of the way from the wing root to the tip, scaled to equal chord length.</p>
+      </div>
+    </section>
+    <section id="build" class="wrap block" data-jump="Build">
+      <div class="section-title"><h2>Build journal</h2><div></div><span class="index">08 Photos</span></div>
+      <div class="journal">
+        <button class="photo-stage" aria-label="Enlarge build photo" aria-haspopup="dialog">
+          <img class="photo" loading="lazy" src="assets/build/airframe.webp" alt="The finished RC jet on a dark table against an orange wall">
+          <svg class="icon" aria-hidden="true"><use href="#expand"/></svg>
+        </button>
+        <div class="journal-info">
+          <div class="navigation-row">
+            <span class="index count"></span>
+            <div class="photo-nav">
+              <button class="tool prev" aria-label="Previous photo"><svg class="icon back" aria-hidden="true"><use href="#arrow"/></svg></button>
+              <button class="tool next" aria-label="Next photo"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+            </div>
+          </div>
+          <div class="caption" aria-live="polite">
+            <h3></h3><p></p>
+          </div>
+          <div class="thumbs" role="group" aria-label="Choose a build photo"></div>
+        </div>
+      </div>
+    </section>
+    <section id="videos" class="wrap block" data-jump="Videos">
+      <div class="section-title"><h2>Build videos</h2><div></div><span class="index">02 Clips</span></div>
+      <div class="movies">
+        <article>
+          <video controls muted playsinline preload="none" aria-labelledby="bench" aria-describedby="bench-desc" poster="assets/build/controls.webp" src="assets/build/controls.mp4"></video>
+          <div>
+            <span class="index">01 / 00:08</span>
+            <h3 id="bench">Control check</h3>
+            <p id="bench-desc">With the airframe on the workbench, I used the transmitter to check how the control surfaces moved.</p>
+          </div>
+        </article>
+        <article>
+          <video controls muted playsinline preload="none" aria-labelledby="walk" aria-describedby="walk-desc" poster="assets/build/walkaround.webp" src="assets/build/walkaround.mp4"></video>
+          <div>
+            <span class="index">02 / 00:18</span>
+            <h3 id="walk">Jet walkaround</h3>
+            <p id="walk-desc">A close look at the assembled jet, from the nose and canopy to the twin fins and exhaust outlet.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="next-build" class="wrap block" data-jump="Rebuild">
+      <div class="section-title"><h2>What I’d change in a rebuild</h2><div></div></div>
+      <div class="lessons">
+        <article>
+          <h3>Reduce airframe weight</h3>
+          <p>I was concerned about structural strength, and the printed parts came out heavier than I planned. I’d try thinner walls and check how much weight I could save while keeping the sections stiff enough.</p>
+        </article>
+        <article>
+          <h3>Introduce wing twist</h3>
+          <p>In AERO 307, I learned about washout. I’d give the tips less incidence than the roots to encourage the wing to stall near the fuselage first and help preserve aileron control.</p>
+        </article>
+        <article>
+          <h3>Build for flight testing</h3>
+          <p>After spending so much time on the first build, I was reluctant to risk losing it. With a lighter rebuild, I’d repeat the ground checks and then take it out for a first flight.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap end"><a href="index.html#projects">← All projects</a><a class="contact-link" href="index.html#contact">Contact Ryan</a><a href="#model">Back to model ↑</a></div>
+  </footer>
+  <dialog id="lightbox" aria-label="Build photos">
+    <button class="dismiss" aria-label="Close photo"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    <img class="photo" alt="">
+    <div class="navigation-row">
+      <button class="tool prev" aria-label="Previous photo"><svg class="icon back" aria-hidden="true"><use href="#arrow"/></svg></button>
+      <span class="index" aria-live="polite"></span>
+      <button class="tool next" aria-label="Next photo"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#131517">
+  <title>Ryan Anderson — Aerospace Engineering Portfolio</title>
+  <meta name="description" content="Aerospace engineering student at Embry-Riddle Aeronautical University. Explore Ryan Anderson’s RC jet, CATIA assemblies, and parametric design work.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="viewer.css">
+  <script defer src="portfolio.js"></script>
+  <script defer src="concept.js"></script>
+  <script defer src="viewer.js"></script>
+  <link rel="stylesheet" href="cad.css">
+  <script defer src="navigation.js"></script>
+  <script defer src="study-viewer.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="outside" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="mark" viewBox="0 0 72 36">
+      <path fill="currentColor" d="M10 3h23c10 0 11 9 6 15-2 3-5 4-9 5l5 10H24l-6-16h10c5 0 6-6 2-6H7zM6 15h10l-6 18H0z"/>
+      <path fill="currentColor" d="M35 33 57 3h9l6 30H61l-3-18-13 18z"/>
+      <path fill="var(--accent)" d="m49 33 8-11 2 11z"/>
+    </symbol>
+  </svg>
+  <header>
+    <div class="wrap mast">
+      <a class="brand" href="#home" aria-label="Ryan Anderson home">
+        <svg aria-hidden="true"><use href="#mark"/></svg>
+        <span>Ryan Anderson</span>
+      </a>
+      <nav id="navigation" aria-label="Main">
+        <a aria-current="location" href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="cad.html">CAD gallery</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+      </nav>
+      <a href="#contact" class="reach">Get in touch <svg class="icon" aria-hidden="true"><use href="#outside"/></svg></a>
+      <button id="menu" aria-expanded="false" aria-controls="navigation" aria-label="Menu"><i></i><i></i></button>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" class="hero" aria-labelledby="name">
+      <div class="wrap stage">
+        <div class="intro">
+          <p class="eyebrow">Aerospace Engineering Portfolio</p>
+          <h1 id="name">Ryan Anderson</h1>
+          <p class="role">Aircraft design · CAD · Testing</p>
+          <p class="summary">I study aerospace engineering at Embry-Riddle Aeronautical University. I design parts in CATIA, build prototypes and test how they perform.</p>
+          <p class="summary">I’m looking for an internship in engineering design and testing.</p>
+          <div class="actions">
+            <a class="cta" href="#projects">View projects <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="cta secondary" href="cad.html">CAD gallery <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+        <figure class="viewer" aria-label="RC jet model views">
+          <div class="drawing" data-angle="hero">
+            <span class="cross tr" aria-hidden="true"></span><span class="cross bl" aria-hidden="true"></span>
+            <div class="callout">
+              <a href="rc-jet.html">RC Jet <svg class="icon" aria-hidden="true"><use href="#outside"/></svg></a>
+              <small>Final Draft</small>
+            </div>
+            <svg class="leader" viewBox="0 0 1000 600" aria-hidden="true">
+              <path d="M70 135H210L309 279"/><circle cx="309" cy="279" r="6"/>
+            </svg>
+            <img id="jet-render" src="assets/jet-hero.webp" width="1800" height="1018" alt="Three-quarter view of the RC jet CAD model with twin fins and extended landing gear" fetchpriority="high">
+          </div>
+          <figcaption></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="projects" class="wrap block">
+      <div class="section-title"><h2>Selected projects</h2><div></div><span class="index" id="project-count"></span></div>
+      <div class="work" id="work"></div>
+      <a class="gallery-link" href="cad.html">Explore the CAD gallery <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </section>
+    <section class="wrap split block" id="experience" aria-labelledby="experience-title">
+      <div class="position">
+        <h2 id="experience-title">Experience</h2>
+        <h3>Resonetics</h3>
+        <p>Lightspeed Engineering Intern</p>
+        <p class="index"><time datetime="2026-06">Jun</time> – <time datetime="2026-08">Aug 2026</time> &nbsp; / &nbsp; Bethel, CT</p>
+      </div>
+      <dl class="contributions">
+        <div>
+          <dt>Automated cooling table</dt>
+          <dd>I designed and built a top-loading cooling table and tested how the sliding door controlled cooling.
+            <a class="social case-link" href="cooling-table.html">Read the cooling table case study <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </dd>
+        </div>
+        <div id="fixtures">
+          <dt>Fixture design</dt>
+          <dd>
+            <p>I designed brackets and adapters in SolidWorks to position trays in a tight space on existing equipment. I revised the bracket shape to give the clamps as much contact area as possible while keeping the parts simple to manufacture.</p>
+            <p>After installation, I saw that the 3D-printed brackets held the trays steady in the intended position.</p>
+          </dd>
+        </div>
+        <div>
+          <dt>Equipment qualification</dt>
+          <dd>
+            <p>I developed Installation Qualification (IQ) and Operational Qualification (OQ) protocols from templates that contained only section headings. To set acceptance criteria, I reviewed operating limits and accuracy specifications and considered how the equipment could fail or become unsafe.</p>
+            <p>I ran preliminary tests to check whether the criteria were achievable and incorporated my supervisor’s feedback before finalizing the protocols.</p>
+          </dd>
+        </div>
+        <div>
+          <dt>Quality investigations</dt>
+          <dd>I used laser profilometry and optical microscopy to map dimensional variations and examine small defects.</dd>
+        </div>
+      </dl>
+    </section>
+    <section class="wrap split block" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <div class="bio">
+        <span class="index">Daytona Beach, FL &nbsp; / &nbsp; Expected <time datetime="2028-05">May 2028</time></span>
+        <h3>Embry-Riddle Aeronautical University</h3>
+        <p>I’m pursuing a B.S. in Aerospace Engineering with a concentration in aeronautics and a minor in computer-aided design and manufacturing.</p>
+        <p>I like working out how a part fits into a larger assembly. On our V8, I compared three timing belt profiles. Adding spline points helped keep the teeth uniform, but made the belt path less smooth.</p>
+        <section class="resume-links" id="resume" aria-labelledby="resume-title">
+          <h3 id="resume-title">Résumé</h3>
+          <div class="links">
+            <a href="assets/resume.pdf" target="_blank" rel="noopener">View PDF ↗</a>
+            <a href="assets/resume.pdf" download="Ryan-Anderson-Resume.pdf">Download PDF ↓</a>
+          </div>
+        </section>
+        <h3 class="skills-title" id="skills-title">Skills in practice</h3>
+        <ul class="skills" aria-labelledby="skills-title">
+          <li><a href="v8.html#components"><span>CATIA surface modeling</span><span>V8 exhaust manifolds</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></li>
+          <li><a href="cad.html?study=B08&amp;view=B09"><span>Kinematics and FEA</span><span>Radial engine piston load</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></li>
+          <li><a href="race-plane.html#plates"><span>Parametric modeling</span><span>CATIA and Excel design table</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></li>
+          <li><a href="race-plane.html#analysis"><span>Finite element analysis</span><span>Wing bending under load</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></li>
+          <li><a href="rc-jet.html#build"><span>Onshape and 3D printing</span><span>RC jet build journal</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></li>
+          <li><a href="#fixtures"><span>SolidWorks fixture design</span><span>Resonetics internship</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></li>
+          <li><a href="cooling-table.html#controls"><span>Functional testing</span><span>Cooling table controls</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a></li>
+        </ul>
+      </div>
+    </section>
+    <footer id="contact">
+      <div class="wrap split">
+        <h2>Get in touch</h2>
+        <div class="links">
+          <a href="mailto:anderr81@my.erau.edu">anderr81@my.erau.edu <svg class="icon" aria-hidden="true"><use href="#outside"/></svg></a>
+          <a href="https://www.linkedin.com/in/ryan-anderson0913" target="_blank" rel="noopener">LinkedIn <svg class="icon" aria-hidden="true"><use href="#outside"/></svg></a>
+        </div>
+      </div>
+      <div class="wrap end"><span>Ryan Anderson</span><a href="#home">Back to top ↑</a></div>
+    </footer>
+  </main>
+</body>
+</html>

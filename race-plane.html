@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#131517">
+  <title>LEGO Race Plane — Ryan Anderson</title>
+  <meta name="description" content="Ryan Anderson’s CATIA wing assembly, finite element analysis and parametric plate design for a LEGO race plane.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="project.css">
+  <script defer src="plates.js"></script>
+  <script defer src="portfolio.js"></script>
+  <link rel="stylesheet" href="cad.css">
+  <script defer src="navigation.js"></script>
+  <script defer src="study-viewer.js"></script>
+</head>
+<body class="project study">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="outside" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="mark" viewBox="0 0 72 36">
+      <path fill="currentColor" d="M10 3h23c10 0 11 9 6 15-2 3-5 4-9 5l5 10H24l-6-16h10c5 0 6-6 2-6H7zM6 15h10l-6 18H0z"/>
+      <path fill="currentColor" d="M35 33 57 3h9l6 30H61l-3-18-13 18z"/>
+      <path fill="var(--accent)" d="m49 33 8-11 2 11z"/>
+    </symbol>
+  </svg>
+  <header>
+    <div class="wrap mast">
+      <a class="brand" href="index.html" aria-label="Ryan Anderson home">
+        <svg aria-hidden="true"><use href="#mark"/></svg>
+        <span>Ryan Anderson</span>
+      </a>
+
+      <a class="backlink" href="index.html#projects"><svg class="icon back" aria-hidden="true"><use href="#arrow"/></svg>All projects</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="wrap stage">
+        <div class="intro">
+          <p class="eyebrow"><span></span>Four-person team / CATIA V5 &amp; Excel</p>
+          <h1 id="name">LEGO Race<br>Plane<span>.</span></h1>
+          <p class="overview">I assembled the 18-piece right wing and modeled its wedge plate. I used finite element analysis to study how the plate bends under a tip load and built an Excel design table for three rectangular plate sizes.</p>
+          <div class="actions">
+            <a class="cta" href="#analysis">Wing analysis <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="social" href="#plates">Excel and macros <svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+        <figure class="plate race">
+          <img src="assets/race-plane.webp" alt="Our team's blue and white CATIA race plane assembly on its display stand">
+          <figcaption>Team assembly <a href="cad.html?study=L18">Explore in 3D ↗</a></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="wing" class="wrap block" data-jump="Wing">
+      <div class="section-title"><h2>Inside the right wing</h2><div></div><span class="index">Assembly and drafting</span></div>
+      <p class="study-lead">I combined my wedge plate and tiles with parts my teammates modeled. My exploded drawing shows how the wedge plate (1) supports the tiles above it and how the wheel holder (11) attaches underneath.</p>
+      <div class="wing-pair">
+        <figure><a href="cad.html?study=L18&amp;view=L17"><img src="assets/wing.webp" width="935" height="448" alt="My CATIA render of the right wing with dark blue studs, angled tiles and a wheel underneath" loading="lazy"><figcaption>My CATIA render of the 18-piece assembly<span class="detail-link">Rotate my wing assembly ↗</span></figcaption></a></figure>
+        <figure><a href="cad.html?study=L18&amp;view=wing-exploded"><img src="assets/cad/wing-exploded.webp" alt="Exploded drawing with numbered parts from the wing assembly" loading="lazy"><figcaption>Exploded view<span class="detail-link">Open my wing drawing ↗</span></figcaption></a></figure>
+      </div>
+    </section>
+    <section id="plates" class="wrap block automation" data-jump="Excel">
+      <div>
+        <h2>One model for three plate sizes</h2>
+        <p>I linked a rectangular plate in CATIA to an Excel design table. Each part number sets the stud count along both axes while the spacing stays fixed.</p>
+        <p>Choose a part number to compare the three exports at the same scale.</p>
+        <div class="plate-options" role="group" aria-label="Plate part number">
+          <button aria-pressed="true">3710<span>1 × 4</span></button>
+          <button aria-pressed="false">3666<span>1 × 6</span></button>
+          <button aria-pressed="false">3460<span>1 × 8</span></button>
+        </div>
+      </div>
+      <figure class="plate-demo">
+        <img src="assets/cad/plate-3710.webp" width="1080" height="480" alt="Four studs in a single row" loading="lazy">
+        <img src="assets/cad/plate-3666.webp" width="1080" height="480" alt="Six studs in a single row" loading="lazy" hidden>
+        <img src="assets/cad/plate-3460.webp" width="1080" height="480" alt="Eight studs in a single row" loading="lazy" hidden>
+        <figcaption aria-live="polite">Part 3710<span>1 × 4</span></figcaption>
+      </figure>
+    </section>
+    <section id="macros" class="wrap block automation" data-jump="Macros">
+      <div>
+        <h2>Two CATIA macros</h2>
+        <p>I used ChatGPT to write two macros that gave our team a consistent starting point for each part. We could reuse the stud spacing and underside features, then add details like the axle hole in the round plate.</p>
+        <p>The rectangular macro takes the stud count in each direction, the piece type and whether to include top studs. The circular macro starts with the diameter in stud units.</p>
+      </div>
+      <div class="macro-pair">
+        <figure>
+          <img src="assets/cad/plate-3022.webp" width="720" height="480" loading="lazy" alt="Square plate with four studs in a two by two grid">
+          <figcaption><b>Rectangular macro</b>2 × 2 plate · 3022</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/cad/plate-4032.webp" width="720" height="480" loading="lazy" alt="Round plate with four studs and a central cross-shaped axle hole">
+          <figcaption><b>Circular macro</b>2 × 2 axle plate · 4032</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="wrap block" id="analysis" data-jump="FEA">
+      <div class="section-title"><h2>Wing bending under a tip load</h2><div></div><span class="index">Finite element analysis</span></div>
+      <p class="study-lead">How would the wing respond if a child pulled down on its tip? I modeled the main ABS plate with the root clamped and applied a <strong>189.9 N downward force</strong> across the outermost two rows of studs. The model assumed the pieces stayed connected.</p>
+      <div class="plots">
+        <figure>
+          <a href="assets/wing-load.webp" aria-label="Open the full-size load and restraint diagram"><img src="assets/wing-load.webp" alt="A clamped row of studs at the root and downward arrows over the last two rows at the tip" loading="lazy"></a>
+          <figcaption><b>Load and restraints</b>The red arrows show where I applied the load. The hatched symbols mark the fixed root.</figcaption>
+        </figure>
+        <figure>
+          <a href="assets/wing-stress.webp" aria-label="Open the full-size von Mises stress plot"><img src="assets/wing-stress.webp" alt="Top view of the von Mises stress contours and scale in pascals" loading="lazy"></a>
+          <figcaption><b>Stress from above</b>From the top, the higher stresses appear around the studs near the fixed end.</figcaption>
+        </figure>
+      </div>
+      <figure class="wall-detail">
+        <a href="assets/wing-underside.webp" aria-label="Open the original underside stress plot">
+          <img src="assets/wing-underside.webp" width="1290" height="432" loading="lazy" alt="Underside of the plate. A red band runs along the lower edge of the thin wall just beyond the fixed root on the left.">
+          <svg viewBox="0 0 1290 432" aria-hidden="true">
+            <path d="M354 308v62h54" fill="none" stroke="#0b4d85" stroke-width="4"/>
+            <path d="M344 318l10-18 10 18" fill="#0b4d85"/>
+            <text x="426" y="380" fill="#103d66" font-size="32" font-weight="750">High stress in underside wall</text>
+          </svg>
+        </a>
+        <figcaption><b>Where a crack could start</b>Turning the plate over reveals a narrow red band along the wall near the clamped root. That’s where I’d look for the first signs of cracking in a physical test.</figcaption>
+      </figure>
+      <div class="interpretation">
+        <h3>What the result tells me</h3>
+        <p>The model predicted a peak von Mises stress of 1,360 MPa, far above the assumed ABS yield strength of 30 MPa. The predicted tip displacement of roughly 0.85 m was also unrealistic. I used the contours to identify a vulnerable area. Determining the breaking load would require modeling plastic deformation and testing how the pieces separate.</p>
+      </div>
+      <p class="reference">Force estimate based on Jones et al., <cite>Child Strength Measures: Children 24 Through 71 Months Old</cite>, University of Michigan Transportation Research Institute, 2023.</p>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap end"><a href="index.html#projects">← All projects</a><a class="contact-link" href="index.html#contact">Contact Ryan</a><a href="#main">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>

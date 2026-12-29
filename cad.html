@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#131517">
+  <title>CAD Gallery — Ryan Anderson</title>
+  <meta name="description" content="Explore Ryan Anderson’s CATIA coursework in surfacing, parametric design, sheet metal, assemblies, drafting and analysis.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="project.css">
+  <link rel="stylesheet" href="cad.css">
+  <script defer src="portfolio.js"></script>
+  <script defer src="study-viewer.js"></script>
+  <script defer src="cad.js"></script>
+  <script defer src="navigation.js"></script>
+</head>
+<body class="catalog">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="sprites" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="mark" viewBox="0 0 72 36">
+      <path fill="currentColor" d="M10 3h23c10 0 11 9 6 15-2 3-5 4-9 5l5 10H24l-6-16h10c5 0 6-6 2-6H7zM6 15h10l-6 18H0z"/>
+      <path fill="currentColor" d="M35 33 57 3h9l6 30H61l-3-18-13 18z"/>
+      <path fill="var(--accent)" d="m49 33 8-11 2 11z"/>
+    </symbol>
+  </svg>
+  <header>
+    <div class="wrap mast">
+      <a class="brand" href="index.html" aria-label="Ryan Anderson home">
+        <svg aria-hidden="true"><use href="#mark"/></svg>
+        <span>Ryan Anderson</span>
+      </a>
+
+      <a class="backlink" href="index.html#projects"><svg class="icon back" aria-hidden="true"><use href="#arrow"/></svg>Projects</a>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <div class="catalog-intro">
+      <p class="eyebrow"><span></span>CATIA / Engineering design</p>
+      <h1>CAD gallery<span>.</span></h1>
+      <p>Rotate assemblies, inspect individual parts and explore the drawings and analysis behind them.</p>
+    </div>
+    <div class="catalog-tools">
+      <label class="study-search">
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg>
+        <input id="find-study" type="search" maxlength="80" aria-label="Search the CAD gallery" placeholder="Search models, drawings and techniques" autocomplete="off" aria-controls="studies">
+      </label>
+      <label class="type-picker">Filter by type
+        <select id="type-filter" aria-controls="studies"><option value="">All types</option></select>
+      </label>
+    </div>
+    <div class="results"><span id="count" role="status"></span><button id="clear-search" hidden>Clear filters</button></div>
+    <div id="studies" aria-label="CAD gallery items"></div>
+    <p id="no-results" hidden>No matches. Try a different search or clear the filters.</p>
+    <noscript>Enable JavaScript to browse the studies.</noscript>
+  </main>
+  <footer><div class="wrap end"><a href="index.html#projects">← Projects</a><a class="contact-link" href="index.html#contact">Contact Ryan</a><a href="#main">Back to top ↑</a></div></footer>
+</body>
+</html>
