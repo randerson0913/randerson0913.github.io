@@ -34,7 +34,7 @@ projects: [
 ],
 
 // First studies in the full gallery. All other items follow automatically.
-featured: ['V20','L18','B08','A27','F01','A26'],
+featured: ['V20','A24','L18','B08','A27','F01','A26'],
 
 // Gallery type and card title for non-model views. Components inherit the
 // first tag of the assembly, unless an individual type is specified here.
@@ -103,7 +103,8 @@ studies: [
    text:'I documented the relationship between the plates and guide pillars in an exploded view. The bottom plate drawing locates the two holes relative to the plate edges.',
    views:[['D04-2','Exploded'],['D04-4','Bottom plate']]},
   {id:'A14',context:'CATIA / ENGR 305',title:'Connecting rod',tags:['Part design'],text:'A recessed web connects the two ends of the rod. The larger end combines a circular bore with mounting features on either side.'},
-  {id:'A24',context:'CATIA / ENGR 305',title:'Mouse housing',tags:['Surfacing'],text:'The curved housing tapers toward the front, where an opening follows the profile of the scroll wheel. Rotate the model to inspect the seam around the shell.'},
+  {id:'A24',context:'CATIA / ENGR 305',title:'Mouse housing',subtitle:'Freeform surfacing in CATIA',tags:['Surfacing'],
+   text:'I shaped the upper shell to taper from the rounded palm rest toward the buttons. Rotate the mouse to follow the seam along the curved sides, then zoom in to see how the opening wraps around the scroll wheel.'},
   {id:'A16',context:'CATIA / ENGR 305',title:'Parametric transition',tags:['Part design'],text:'A circular neck transitions into a wide rectangular opening in this parametric modeling exercise.'},
   {id:'L02',context:'CATIA / ENGR 305',title:'Rounded right panel',tags:['Part design'],text:'This curved race plane part combines a rounded exterior with a flat mounting face. The right-hand model is part 50956.',link:['race-plane.html','LEGO Race Plane']},
   {id:'L16',context:'CATIA / ENGR 305',title:'Right wing wedge plate',tags:['Part design','Analysis'],text:'I modeled the 6 × 12 wedge plate and analyzed the wing under a tip load. The load diagram shows the fixed root and the rows of studs where I applied the force.',views:[['wing-load','Load case'],['wing-stress','Stress plot'],['wing-underside','Underside','The red band along the underside wall near the clamped root shows where stress concentrated under the simulated tip load.']],link:['race-plane.html#analysis','Wing analysis']},
