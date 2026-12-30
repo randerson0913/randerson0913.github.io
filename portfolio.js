@@ -34,7 +34,7 @@ projects: [
 ],
 
 // First studies in the full gallery. All other items follow automatically.
-featured: ['V20','A24','L18','B08','A27','F01','A26'],
+featured: ['V20','A24','L18','B08','A27','F01','A11','A32','A31','A26'],
 
 // Gallery type and card title for non-model views. Components inherit the
 // first tag of the assembly, unless an individual type is specified here.
@@ -78,7 +78,6 @@ studies: [
    link:['v8.html#kinematics','Watch the CATIA replay']},
   {id:'A26',context:'CATIA / ENGR 305',title:'Continuous chair surface',subtitle:'Surface design in CATIA',tags:['Surfacing'],
    text:'I modeled the backrest, seat and base as one continuous shell in CATIA. Rotate the chair to the side to trace the changes in curvature between them.'},
-  {id:'A18',context:'CATIA / ENGR 305',title:'Bladed rotor',tags:['Part design'],text:'A circular pattern repeats the angled blades around the hub. Compare the side profile with the view down the bore to see the blade angle and spacing.'},
   {id:'A31',context:'CATIA / ENGR 305',title:'Reusable ribbed boss',subtitle:'CATIA PowerCopy',tags:['Knowledge templates','Part design','Surfacing'],model:'Basic boss',
    text:'I modeled a hollow boss with four reinforcing ribs and saved it as a CATIA PowerCopy. This let me reuse the design while keeping the individual features editable. In this version, all four ribs end on a flat base.',
    parts:[['A30','Adaptive boss','Fitting a boss to a curved surface','I used CATIA’s PowerCopy to reuse the boss and its four reinforcing ribs on a curved base. The ribs extend to meet the surface, so their heights vary with the curvature of the base.']]},
@@ -106,11 +105,12 @@ studies: [
   {id:'A24',context:'CATIA / ENGR 305',title:'Mouse housing',subtitle:'Freeform surfacing in CATIA',tags:['Surfacing'],
    text:'I shaped the upper shell to taper from the rounded palm rest toward the buttons. Rotate the mouse to follow the seam along the curved sides, then zoom in to see how the opening wraps around the scroll wheel.'},
   {id:'A16',context:'CATIA / ENGR 305',title:'Parametric transition',tags:['Part design'],text:'A circular neck transitions into a wide rectangular opening in this parametric modeling exercise.'},
-  {id:'L02',context:'CATIA / ENGR 305',title:'Rounded right panel',tags:['Part design'],text:'This curved race plane part combines a rounded exterior with a flat mounting face. The right-hand model is part 50956.',link:['race-plane.html','LEGO Race Plane']},
-  {id:'L16',context:'CATIA / ENGR 305',title:'Right wing wedge plate',tags:['Part design','Analysis'],text:'I modeled the 6 × 12 wedge plate and analyzed the wing under a tip load. The load diagram shows the fixed root and the rows of studs where I applied the force.',views:[['wing-load','Load case'],['wing-stress','Stress plot'],['wing-underside','Underside','The red band along the underside wall near the clamped root shows where stress concentrated under the simulated tip load.']],link:['race-plane.html#analysis','Wing analysis']},
   {id:'A04',context:'CATIA / ENGR 305',title:'Forked linkage',tags:['Part design'],text:'The forks and circular bores face different directions around a central web.'},
   {id:'A27',context:'CATIA / ENGR 305',subtitle:'Adaptive surface modeling',title:'Corrugated transition',tags:['Surfacing'],text:'I modeled a series of corrugations along a bend between two rectangular ends. The folds sit closer together on the inside of the bend and spread apart on the outside.'},
-  {id:'P26',context:'CATIA / ENGR 120',title:'Twisted transition',tags:['Surfacing'],text:'The two square openings connect through a narrow, twisted middle section.'}
+  {id:'P26',context:'CATIA / ENGR 120',title:'Twisted transition',tags:['Surfacing'],text:'The two square openings connect through a narrow, twisted middle section.'},
+  {id:'A18',context:'CATIA / ENGR 305',title:'Bladed rotor',tags:['Part design'],text:'A circular pattern repeats the angled blades around the hub. Compare the side profile with the view down the bore to see the blade angle and spacing.'},
+  {id:'L16',context:'CATIA / ENGR 305',title:'Right wing wedge plate',tags:['Part design','Analysis'],text:'I modeled the 6 × 12 wedge plate and analyzed the wing under a tip load. The load diagram shows the fixed root and the rows of studs where I applied the force.',views:[['wing-load','Load case'],['wing-stress','Stress plot'],['wing-underside','Underside','The red band along the underside wall near the clamped root shows where stress concentrated under the simulated tip load.']],link:['race-plane.html#analysis','Wing analysis']},
+  {id:'L02',context:'CATIA / ENGR 305',title:'Rounded right panel',tags:['Part design'],text:'This curved race plane part combines a rounded exterior with a flat mounting face. The right-hand model is part 50956.',link:['race-plane.html','LEGO Race Plane']}
 ]
 }
 
